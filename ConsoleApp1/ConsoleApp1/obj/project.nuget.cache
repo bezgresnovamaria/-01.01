@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "ds9YqHnXQfo=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\bezgr\\Desktop\\мдк0101\\ConsoleApp1\\ConsoleApp1\\ConsoleApp1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\bezgr\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.24.2-preview.1\\microsoft.visualstudio.azure.containers.tools.targets.1.24.2-preview.1.nupkg.sha512"
+  ],
+  "logs": []
+}
